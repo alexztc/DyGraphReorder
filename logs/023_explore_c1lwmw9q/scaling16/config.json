@@ -1,0 +1,16 @@
+{
+  "threads": 16,
+  "seed": 21,
+  "steps": 21,
+  "repeats": 3,
+  "event_delta": true,
+  "start_pct": 50,
+  "names": [
+    "mathoverflow",
+    "linux",
+    "sx-askubuntu",
+    "email"
+  ],
+  "until": 1797263880.0,
+  "window_pct": 0
+}

@@ -1,0 +1,18 @@
+{
+  "threads": 8,
+  "seed": 21,
+  "steps": 51,
+  "repeats": 3,
+  "event_delta": true,
+  "start_pct": 50,
+  "names": [
+    "email",
+    "mathoverflow",
+    "linux",
+    "sx-askubuntu",
+    "wiki-talk-temporal",
+    "sx-superuser"
+  ],
+  "until": 1797263880.0,
+  "window_pct": 0
+}

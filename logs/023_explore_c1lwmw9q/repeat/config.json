@@ -1,0 +1,19 @@
+{
+  "threads": 8,
+  "seed": 42,
+  "steps": 51,
+  "repeats": 3,
+  "event_delta": true,
+  "start_pct": 50,
+  "names": [
+    "as-733",
+    "as-caida",
+    "mathoverflow",
+    "linux",
+    "sx-askubuntu",
+    "wiki-talk-temporal",
+    "sx-superuser"
+  ],
+  "until": 1797263880.0,
+  "window_pct": 0
+}

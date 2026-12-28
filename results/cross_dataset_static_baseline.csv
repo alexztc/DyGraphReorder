@@ -1,0 +1,11 @@
+source,dataset,num_vertices,nnz_A,row_spgemm_mean_ms,row_spgemm_median_ms,row_spgemm_std_ms,status,notes
+SNAP,sx-askubuntu,159316,596933,49.1021,49.0266,0.6457,READY,"3/3 trials; A*A out_nnz=84,058,585"
+SNAP,sx-superuser,194085,924886,89.7509,89.3949,0.9619,READY,"3/3 trials; A*A out_nnz=150,013,804"
+GraphTide,linux,193269,1078218,0.5467,0.5449,0.0178,READY,3/3 trials
+SNAP,wiki-talk-temporal,1140149,3309592,771.9965,771.2441,3.2767,READY,"3/3 trials; A*A out_nnz=628,133,664"
+TGB,tgbl-coin-v2,638486,3862031,9376.7903,9408.4383,68.3288,READY,"3/3 trials; A*A out_nnz=16,933,760,006"
+GraphTide,central-america,3708369,4573367,11.7908,11.9396,0.2995,READY,"3/3 trials; A*A out_nnz=5,557,714"
+TGB,tgbl-review-v2,352637,4730223,142.9968,142.6919,0.8445,READY,"3/3 trials; A*A out_nnz=256,770,700"
+GraphTide,australia-oceania,7162300,9416153,32.7373,32.8813,0.3538,READY,"3/3 trials; A*A out_nnz=12,367,107"
+TGB,tgbl-comment,994790,35531704,15542.9193,16180.7182,1622.0356,READY,"3/3 trials; A*A out_nnz=10,185,358,704"
+SNAP,sx-stackoverflow,2601977,36233450,10865.613,10819.4033,403.3974,READY,"3/3 trials; A*A out_nnz=14,957,704,195"

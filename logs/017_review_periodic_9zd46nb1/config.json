@@ -1,0 +1,8 @@
+{
+  "data": "data/tgb/raw/tgbl_review/tgbl-review_edgelist_v2.csv",
+  "weighting": "latest_rating_in_csv_order",
+  "threads": 8,
+  "multiply_interval": 10000,
+  "reorder_interval": 200000,
+  "tail": "include_final_snapshot"
+}

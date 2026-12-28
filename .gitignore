@@ -1,0 +1,14 @@
+/data/
+/clusterwise-spgemm/
+/reordering-spgemm/
+/overleaf-*/
+/.env*
+__pycache__/
+*.pyc
+*.so
+*.o
+*.bin
+*.csr
+*.f64
+*.mtx
+*.pem

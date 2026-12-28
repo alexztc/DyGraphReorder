@@ -1,0 +1,28 @@
+{
+  "threads": 8,
+  "seed": 21,
+  "steps": 11,
+  "repeats": 2,
+  "event_delta": false,
+  "start_pct": 50,
+  "names": [
+    "CollegeMsg",
+    "reddit",
+    "central-america",
+    "australia-oceania",
+    "south-america",
+    "movielens",
+    "rec-amazon-ratings",
+    "tgbl-flight",
+    "tgbl-review",
+    "brightkite",
+    "tgbl-coin",
+    "soc-youtube-growth",
+    "wikipedia",
+    "tgbl-comment",
+    "gowalla",
+    "sx-stackoverflow"
+  ],
+  "until": 1797263880.0,
+  "window_pct": 0
+}

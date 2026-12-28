@@ -1,0 +1,19 @@
+{
+  "threads": 8,
+  "reorder": 352636,
+  "multiply": 100000,
+  "weighting": "latest_rating_in_csv_order",
+  "methods": [
+    "sc",
+    "random",
+    "rcm",
+    "amd",
+    "nd",
+    "gp",
+    "hp",
+    "gray",
+    "rabbit",
+    "degree",
+    "slashburn"
+  ]
+}

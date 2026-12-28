@@ -1,0 +1,14 @@
+{
+  "threads": 8,
+  "seed": 21,
+  "steps": 101,
+  "repeats": 5,
+  "event_delta": true,
+  "start_pct": 50,
+  "names": [
+    "bitcoinalpha",
+    "bitcoinotc"
+  ],
+  "until": 1797263880.0,
+  "window_pct": 0
+}

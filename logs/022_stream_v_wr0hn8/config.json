@@ -1,0 +1,17 @@
+{
+  "names": [
+    "as-733",
+    "as-caida",
+    "email",
+    "mathoverflow",
+    "linux",
+    "wiki-talk-temporal",
+    "sx-askubuntu",
+    "sx-superuser"
+  ],
+  "threads": 8,
+  "repeats": 3,
+  "steps": 101,
+  "start_pct": 50,
+  "seed": 21
+}

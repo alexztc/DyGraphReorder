@@ -1,0 +1,19 @@
+{
+  "threads": 8,
+  "seed": 93,
+  "steps": 301,
+  "repeats": 4,
+  "event_delta": true,
+  "start_pct": 50,
+  "names": [
+    "as-733",
+    "as-caida",
+    "bitcoinalpha",
+    "bitcoinotc",
+    "CollegeMsg",
+    "reddit"
+  ],
+  "until": 1797264000.0,
+  "window_pct": 0,
+  "fast": true
+}

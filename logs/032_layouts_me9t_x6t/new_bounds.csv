@@ -1,0 +1,11 @@
+dataset,run,shared,shared_speed,ideal_speed,gap,Core,MIS,Color,BFS,BC,CC,PR,TC
+email,email_0_73_8,degree,1.1374720565721792,1.149998088577847,1.0110121667897631,degree,hub,orig,orig,frozen,block,degree,degree
+reddit,reddit_0_73_8,degree,1.4257140617901856,1.4410399046282458,1.0107495908533137,degree,degree,orig,degree,degree,degree,degree,degree
+bitcoinotc,bitcoinotc_0_73_8,degree,1.0852875429421682,1.1069667592286583,1.0199755506524277,degree,orig,orig,degree,degree,degree,degree,degree
+as-caida,as-caida_0_73_8,degree,1.456877222139012,1.477268803725224,1.0139967742486031,degree,frozen,orig,degree,degree,rcm,degree,degree
+CollegeMsg,CollegeMsg_0_73_8,degree,1.0481828389532588,1.0638448348751197,1.0149420457384146,degree,frozen,orig,hub,degree,rcm,random,degree
+sx-superuser,sx-superuser_0_73_8,degree,1.2874318755549305,1.3043665922640362,1.013153874026776,degree,hub,orig,degree,degree,degree,degree,degree
+as-733,as-733_0_73_8,degree,1.153349763231555,1.17795215035308,1.0213312456514423,degree,hub,orig,degree,degree,degree,random,degree
+mathoverflow,mathoverflow_0_73_8,degree,1.2101969231587746,1.223406572352554,1.0109152890252773,degree,hub,orig,degree,degree,degree,degree,degree
+linux,linux_0_73_8,degree,1.2663261226921279,1.284110114369151,1.0140437691036612,degree,bucket,orig,degree,rcm,degree,degree,degree
+sx-askubuntu,sx-askubuntu_0_73_8,degree,1.3426653788917475,1.3583795658198732,1.0117037254219636,degree,degree,orig,degree,degree,degree,degree,degree

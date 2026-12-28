@@ -1,0 +1,1 @@
+{"threads": 8, "seed": 42, "repeats": 4, "steps": 1001, "start_pct": 50, "window_pct": 10, "event_delta": true, "online": true, "incremental": true}
